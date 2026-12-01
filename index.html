@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0714">
+<title>Тапочка — великий тапатель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg"></div>
+<div class="bg-glow" id="bgGlow"></div>
+
+<header class="hud">
+  <div class="hud-main">
+    <div class="brand"><span class="brand-ico">🩴</span><span class="brand-txt">ТАПОЧКА</span></div>
+    <div class="balance"><b id="points">0</b><small>баллов</small></div>
+    <div class="rate"><span id="rate">+0</span> /сек</div>
+  </div>
+  <div class="hud-btns">
+    <button id="btnPrestige" class="btn-icon" title="Стирка">🧼<span class="badge" id="fluffCount">0</span></button>
+    <button id="btnStory" class="btn-icon" title="Дневник">📜</button>
+    <button id="btnHelp" class="btn-icon" title="Как играть">❓</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" id="stage">
+    <div class="combo-box" id="comboBox" hidden>
+      <div class="combo-mult" id="comboMult">x1.0</div>
+      <div class="combo-bar"><i id="comboFill"></i></div>
+    </div>
+    <div class="slipper-wrap" id="slipperWrap">
+      <div class="tap-pad" id="slipperHost"></div>
+    </div>
+    <div class="tap-hint" id="tapHint">тапай по тапку</div>
+    <div class="stat-strip">
+      <div><span id="statTap">1</span><small>за тап</small></div>
+      <div><span id="statCombo">x1.0</span><small>комбо</small></div>
+      <div><span id="statMult">x1.0</span><small>множитель</small></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="upgrades">💪 Прокачка</button>
+      <button class="tab" data-tab="auto">🤖 Авто</button>
+      <button class="tab" data-tab="skins">🎨 Скины</button>
+      <button class="tab" data-tab="quests">📋 Задания</button>
+      <button class="tab" data-tab="ach">🏆 Достижения</button>
+      <button class="tab" data-tab="withdraw">💰 Вывод</button>
+    </nav>
+    <div class="panes">
+      <div class="pane active" id="pane-upgrades"></div>
+      <div class="pane" id="pane-auto"></div>
+      <div class="pane" id="pane-skins"></div>
+      <div class="pane" id="pane-quests"></div>
+      <div class="pane" id="pane-ach"></div>
+      <div class="pane" id="pane-withdraw"></div>
+    </div>
+  </section>
+</main>
+
+<div class="fx" id="fx"></div>
+<div class="toasts" id="toasts"></div>
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <button class="modal-x" id="modalX">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
